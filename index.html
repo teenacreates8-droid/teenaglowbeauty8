@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Beauty</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#FFF7F8;
+}
+
+/* Top Bar */
+
+.top-bar{
+background:#FADCE5;
+text-align:center;
+padding:10px;
+font-size:14px;
+color:#444;
+}
+
+/* Navigation */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 60px;
+background:white;
+box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#E75480;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#333;
+font-weight:bold;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#E75480;
+}
+
+/* Hero Section */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:70px;
+background:#FFF1F4;
+}
+
+.hero-text{
+width:45%;
+}
+
+.hero-text h4{
+color:#E75480;
+margin-bottom:15px;
+letter-spacing:2px;
+}
+
+.hero-text h1{
+font-size:55px;
+line-height:65px;
+color:#222;
+}
+
+.hero-text span{
+color:#E75480;
+}
+
+.hero-text p{
+margin:20px 0;
+color:#555;
+line-height:28px;
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 32px;
+background:#E75480;
+color:white;
+text-decoration:none;
+border-radius:30px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#222;
+transform:scale(1.05);
+}
+
+.hero-image{
+width:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:20px;
+}
+
+.hero-image img{
+width:550px;
+transition:.3s;
+}
+
+.hero-image img:hover{
+transform:scale(1.05);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero{
+flex-direction:column;
+text-align:center;
+padding:40px 20px;
+}
+
+.hero-text,
+.hero-image{
+width:100%;
+}
+
+.hero-image{
+margin-top:30px;
+}
+
+.hero-image img{
+width:160px;
+}
+
+}
+
+footer{
+background:#FADCE5;
+text-align:center;
+padding:18px;
+color:#444;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="top-bar">
+✨ FREE SHIPPING ON ORDERS ABOVE ₹999
+</div>
+
+<nav>
+
+<div class="logo">
+Glow Beauty
+</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Shop</a></li>
+<li><a href="#">Skincare</a></li>
+<li><a href="#">Makeup</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h4>ENHANCE YOUR NATURAL BEAUTY</h4>
+
+<h1>
+Glow Up With <br>
+<span>Premium Beauty</span><br>
+Products
+</h1>
+
+<p>
+Discover premium skincare and makeup products
+that make you look beautiful every day.
+</p>
+
+<a href="#" class="btn">
+Shop Now
+</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="images/products.png" alt="Beauty Products">
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Glow Beauty | All Rights Reserved
+
+</footer>
+
+</body>
+</html>
